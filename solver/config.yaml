@@ -1,0 +1,16 @@
+# Solver (AI front-door) configuration.
+# You supply the API key via the ANTHROPIC_API_KEY environment variable.
+
+model: claude-sonnet-4-5          # any capable model; swap as you like
+max_tokens: 2000
+temperature: 0                    # we want the steadiest reasoning, not variety
+
+# Where the prompt lives (relative to this file).
+prompt_file: prompt.md
+
+# Reading a problem from a photo first (vision), then solving its text.
+vision:
+  enabled: true
+  ocr_instruction: >
+    Transcribe the math problem in this image exactly, preserving every symbol.
+    If it is in Russian, keep the Russian and also give an English translation.

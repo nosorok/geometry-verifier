@@ -1,0 +1,6 @@
+# Verifier (runs with no model key)
+sympy>=1.12
+
+# Optional: only the AI front-door (solver/) needs these
+# anthropic>=0.39
+# pyyaml>=6.0
