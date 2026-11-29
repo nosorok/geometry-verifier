@@ -1,4 +1,4 @@
-# Geometry from words — an AI that solves, and plain code that checks it
+# Geometry from words - an AI that solves, and plain code that checks it
 
 Ask an AI a math question and it answers with total confidence — whether it's
 right or wrong. This is a small system built to show where that can be fixed.
